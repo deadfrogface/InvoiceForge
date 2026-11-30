@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "kind": "software",
+  "at": "2026-11-30T09:12:39.238Z",
+  "stack": "JS + Python · Electron",
+  "score": 69,
+  "auto": [
+    {
+      "id": "tests",
+      "label": "Automatische Tests, die in CI laufen (Testanzahl > 0)",
+      "state": "ok",
+      "detail": "30 Testdateien, laufen in CI – Anzahl im Log prüfen"
+    },
+    {
+      "id": "secrets",
+      "label": "Keine Schlüssel, Keystores oder Zugangsdaten im Repo",
+      "state": "ok",
+      "detail": "nichts gefunden"
+    },
+    {
+      "id": "deps",
+      "label": "Abhängigkeiten fest gepinnt und auf Lücken geprüft",
+      "state": "warn",
+      "detail": "5 npm-Pakete mit ^/~ (electron-store@^8.1.0, jspdf@^2.5.1, jspdf-autotable@^3.8.2 … (5)); keine Lock-Datei; keine Prüfung auf bekannte Lücken in CI (npm audit / pip-audit / OSV-Scanner)"
+    },
+    {
+      "id": "electron",
+      "label": "Electron: contextIsolation, sandbox, kein nodeIntegration, CSP, Navigation gesperrt",
+      "state": "warn",
+      "detail": "main/main.js: sandbox nicht ausdrücklich an, Navigation/neue Fenster nicht abgefangen (will-navigate, setWindowOpenHandler), keine Content-Security-Policy"
+    },
+    {
+      "id": "cloudai",
+      "label": "Personenbezogene Inhalte gehen nicht an Cloud-KI",
+      "state": "ok",
+      "detail": "keine Cloud-KI-Aufrufe gefunden"
+    },
+    {
+      "id": "patterns",
+      "label": "Keine riskanten Muster (innerHTML mit Daten, eval, shell=True, TLS aus)",
+      "state": "warn",
+      "detail": "renderer/app.js (1× innerHTML) – innerHTML nur mit escapten Daten"
+    },
+    {
+      "id": "look",
+      "label": "Eigenes Design-System, kein Vibe-Code-Standardlook, kein Blau",
+      "state": "ok",
+      "detail": "Tokens vorhanden, keine Standardmuster"
+    },
+    {
+      "id": "prose",
+      "label": "Keine Floskeln in Oberfläche, Fehlermeldungen und Store-Text",
+      "state": "ok",
+      "detail": "keine Floskeln aus der Lint-Liste gefunden"
+    },
+    {
+      "id": "ci",
+      "label": "Kostenlose Sicherheits-Gates in CI (gitleaks, Semgrep, SBOM)",
+      "state": "warn",
+      "detail": "keine · fehlt: Geheimnisse, Code-Muster, SBOM"
+    },
+    {
+      "id": "docs",
+      "label": "SECURITY.md, Datenschutzerklärung und Changelog vorhanden",
+      "state": "bad",
+      "detail": "fehlt: SECURITY.md mit Meldeadresse (CRA), Datenschutzerklärung, Changelog"
+    },
+    {
+      "id": "rails",
+      "label": "Claude-Leitplanken: Deny-Regeln, CLAUDE.md mit Software-Check, ARCHITECTURE.md",
+      "state": "bad",
+      "detail": "fehlt: Deny-Regeln in .claude/settings.json, ARCHITECTURE.md"
+    },
+    {
+      "id": "size",
+      "label": "Keine Riesendateien (wartbar für eigene Bugfixes)",
+      "state": "ok",
+      "detail": "alle Code-Dateien unter 60 KB"
+    },
+    {
+      "id": "einvoice",
+      "label": "E-Rechnung und GoBD: EN 16931, KoSIT-Validator, Golden Files, Festschreibung",
+      "state": "ok",
+      "detail": "alles erkennbar vorhanden"
+    }
+  ]
+}
