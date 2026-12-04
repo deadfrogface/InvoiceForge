@@ -1,3 +1,4 @@
+// Kanäle müssen in main/ipc/channels.js stehen (Vertrag; Sandbox-Preload kann ihn nicht laden, Test prüft die Gleichheit).
 const { contextBridge, ipcRenderer } = require('electron');
 
 contextBridge.exposeInMainWorld('invoiceForge', {
