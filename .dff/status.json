@@ -1,19 +1,26 @@
 {
   "project": "InvoiceForge",
   "stage": "In Arbeit",
-  "updated": "2026-11-27T09:03:00.000Z",
-  "now": "XBRL-Export fertigstellen; die Buchführung steckt bereits in DFF Studios.",
+  "updated": "2026-12-04T10:54:12.366Z",
+  "now": "Systeme getrennt (Rechnungskern, PDF-Adapter, Main-Adapter, geprüfte IPC) – PR claude/systeme-trennen wartet auf Prüfung.",
   "version": "1.0.0",
   "next": [
+    "PR „Systeme trennen“ prüfen und mergen",
+    "Buchhaltungs-Module (bookkeeping, double-entry) in Kern + Datei-Adapter trennen",
+    "PDF-Erzeugung in den Main-Prozess (mit Byte-Vergleich)",
     "XBRL-Export abschließen",
-    "E-Rechnung (ZUGFeRD/XRechnung) einbauen",
-    "Gratis-Stufe festlegen (z. B. 10 Rechnungen pro Jahr)"
+    "E-Rechnung (ZUGFeRD/XRechnung) einbauen"
   ],
   "blockers": [],
   "tagline": "Rechnungen und Einnahmen-Überschuss-Rechnung offline – für Kleinunternehmer und Kreative.",
   "color": "#a8323f",
   "icon": "lucide:receipt-euro",
   "log": [
+    {
+      "date": "2026-12-04",
+      "summary": "Systeme getrennt: Rechnungsregeln in core/invoice, PDF-Layout in modules/invoice-pdf, Main mit Adaptern und geprüften IPC-Kanälen, Abhängigkeits- und Vergleichstests (75 Tests).",
+      "by": "Claude Code"
+    },
     {
       "date": "2026-11-27",
       "summary": "Statusdatei für DFF Studios angelegt (Stand, nächste Schritte, Aussehen).",
