@@ -1,15 +1,15 @@
 {
   "version": 1,
   "kind": "software",
-  "at": "2026-11-30T09:12:39.238Z",
+  "at": "2026-12-04T10:54:13.422Z",
   "stack": "JS + Python · Electron",
-  "score": 69,
+  "score": 73,
   "auto": [
     {
       "id": "tests",
       "label": "Automatische Tests, die in CI laufen (Testanzahl > 0)",
       "state": "ok",
-      "detail": "30 Testdateien, laufen in CI – Anzahl im Log prüfen"
+      "detail": "35 Testdateien, laufen in CI – Anzahl im Log prüfen"
     },
     {
       "id": "secrets",
@@ -27,7 +27,7 @@
       "id": "electron",
       "label": "Electron: contextIsolation, sandbox, kein nodeIntegration, CSP, Navigation gesperrt",
       "state": "warn",
-      "detail": "main/main.js: sandbox nicht ausdrücklich an, Navigation/neue Fenster nicht abgefangen (will-navigate, setWindowOpenHandler), keine Content-Security-Policy"
+      "detail": "Navigation/neue Fenster nicht abgefangen (will-navigate, setWindowOpenHandler), keine Content-Security-Policy"
     },
     {
       "id": "cloudai",
@@ -68,8 +68,8 @@
     {
       "id": "rails",
       "label": "Claude-Leitplanken: Deny-Regeln, CLAUDE.md mit Software-Check, ARCHITECTURE.md",
-      "state": "bad",
-      "detail": "fehlt: Deny-Regeln in .claude/settings.json, ARCHITECTURE.md"
+      "state": "warn",
+      "detail": "fehlt: Deny-Regeln in .claude/settings.json"
     },
     {
       "id": "size",
